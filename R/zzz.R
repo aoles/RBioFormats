@@ -53,7 +53,7 @@
 }
 
 .bioformats_jar_url <- function (ver) {
-  url_template <- "https://downloads.openmicroscopy.org/bio-formats/%s/artifacts/%s"
+  url_template <- "https://github.com/ome/bioformats/releases/download/v%s/%s"
   jar <- "bioformats_package.jar"
   sprintf(url_template, ver, jar)
 }

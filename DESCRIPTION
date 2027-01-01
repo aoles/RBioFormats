@@ -1,6 +1,6 @@
 Package: RBioFormats
 Version: 1.5.1
-BioFormats: 7.3.0
+BioFormats: 9.0.0
 Title: R interface to Bio-Formats
 Description: An R package which interfaces the OME Bio-Formats Java library to
     allow reading of proprietary microscopy image data and metadata.
@@ -27,7 +27,7 @@ Suggests:
     knitr,
     testthat,
     xml2
-SystemRequirements: Java (>= 1.7)
+SystemRequirements: Java (>= 11)
 License: GPL-3
 VignetteBuilder: knitr
 Collate:
